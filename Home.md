@@ -44,7 +44,24 @@
 }
 ```
 
-### 影院详情接口 （未完成）
+### 影院列表接口 
+`/api/cinema/pagelist`
+ - name
+ - page
+ - page_size
+
+```
+{
+    code: 200,
+    message: '', 
+    data: {
+        count: 10,
+        list: [],
+    }
+}
+```
+
+### 影院详情接口 
 `/api/cinema/get`
  - id
 
