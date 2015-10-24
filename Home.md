@@ -27,24 +27,7 @@
 }
 ```
 
-### 根据影片id获取排片列表
-`/api/vote/pagelistbyfilmid`
- - film_id
- - page
- - page_size
-
-```
-{
-    code: 200,
-    message: '', 
-    data: {
-        count: 228,
-        list: [],
-    }
-}
-```
-
-### 影院列表接口 
+### 影院列表
 `/api/cinema/pagelist`
  - name
  - page
@@ -61,7 +44,7 @@
 }
 ```
 
-### 影院详情接口 
+### 影院详情
 `/api/cinema/get`
  - id
 
@@ -70,6 +53,24 @@
     code: 200,
     message: '', 
     data: {
+        list: [],
+    }
+}
+```
+
+
+### 根据影片id获取排片列表
+`/api/vote/pagelistbyfilmid`
+ - film_id
+ - page
+ - page_size
+
+```
+{
+    code: 200,
+    message: '', 
+    data: {
+        count: 228,
         list: [],
     }
 }
