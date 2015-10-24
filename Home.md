@@ -33,6 +33,7 @@
  - page
  - page_size
 
+```
 {
     code: 200,
     message: '', 
@@ -41,6 +42,7 @@
         list: [],
     }
 }
+```
 
 ### 影院详情接口 （未完成）
 `/api/cinema/get`
