@@ -23,7 +23,7 @@
     data: {}
 }
 
-### 根据影片id获取影院列表
+### 根据影片id获取排片列表
 `/api/vote/pagelistbyfilmid`
  - film_id
  - page
